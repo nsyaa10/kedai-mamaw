@@ -1,0 +1,28 @@
+{
+	"name": "kedai-mie-mamaw",
+	"version": "1.0.0",
+	"description": "Website Resmi Kedai Mie Mamaw dibangun dengan SvelteKit",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''"
+	},
+	"devDependencies": {
+		"@iconify/svelte": "^5.2.4",
+		"@sveltejs/adapter-auto": "^8.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"svelte": "^5.57.2",
+		"vite": "^8.3.0"
+	},
+	"dependencies": {
+		"motion": "^14.14.0"
+	}
+}
